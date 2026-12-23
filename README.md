@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 - **Computer Vision** — детекция, распознавание лиц, биометрия
 - **Deep Learning** — PyTorch, CNN, Мобильные сети
 - **Model compression** — тензорные разложения (Tensor Train), лёгкие архитектуры
-- **NLP** - классификация текстов, RAG
+- **NLP** - классификация текстов, настройка агентов, генеративный ИИ
 - **Databases** - работаю в PostgreSQL с различными проектами, затрагивающими базы данных
 ## В работе
 
